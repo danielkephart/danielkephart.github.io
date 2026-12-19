@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ site.title }} | {{ page.title | default: site.description }}</title>
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+
+        {% if site.logo %}
+          <img src="{{ site.logo | relative_url }}" alt="{{ site.title }}" />
+        {% endif %}
+
+        <p>{{ site.description }}</p>
+
+        <nav class="site-nav">
+          <a href="{{ '/' | relative_url }}">Home</a>
+          <a href="{{ '/research' | relative_url }}">Research</a>
+          <a href="{{ '/teaching' | relative_url }}">Teaching</a>
+          <!-- We'll uncomment these when we add them later! -->
+          <!-- <a href="{{ '/cv' | relative_url }}">CV</a> -->
+          <!-- <a href="{{ '/blog' | relative_url }}">Blog</a> -->
+        </nav>
+
+        <div class="sidebar-links">
+          <p><a href="mailto:you@university.edu">Email</a> &middot; <a href="https://scholar.google.com">Scholar</a> &middot; <a href="https://github.com/your-username">GitHub</a> &middot; <a href="https://orcid.org">ORCID</a></p>
+        </div>
+      </header>
+
+      <section>
+        {{ content }}
+      </section>
+
+      <footer>
+        <p><small>&copy; {{ 'now' | date: '%Y' }} {{ site.title }}. Hosted on GitHub Pages.</small></p>
+      </footer>
+    </div>
+  </body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ site.title }} | {{ page.title | default: site.description }}</title>
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+
+        {% if site.logo %}
+          <img src="{{ site.logo | relative_url }}" alt="{{ site.title }}" />
+        {% endif %}
+
+        <p>{{ site.description }}</p>
+
+        <nav class="site-nav">
+          <a href="{{ '/' | relative_url }}">Home</a>
+          <a href="{{ '/research' | relative_url }}">Research</a>
+          <a href="{{ '/teaching' | relative_url }}">Teaching</a>
+          <!-- We'll uncomment these when we add them later! -->
+          <!-- <a href="{{ '/cv' | relative_url }}">CV</a> -->
+          <!-- <a href="{{ '/blog' | relative_url }}">Blog</a> -->
+        </nav>
+
+        <div class="sidebar-links">
+          <p><a href="mailto:dkephart@ur.rochester.edu">Email</a> &middot; <a href="https://scholar.google.com/citations?hl=en&view_op=list_works&gmla=AD5itAoK3l25ByE2FredMHkut7UBKRZaMLsGV6P2GsrZ0wIhL33eG-iQQDvpgwBozorzsf0Bc56sqynjkTNljQ&user=XIJLMQ0AAAAJ">Scholar</a></p>
+        </div>
+      </header>
+
+      <section>
+        {{ content }}
+      </section>
+
+      <footer>
+        <p><small>&copy; {{ 'now' | date: '%Y' }} {{ site.title }}. Hosted on GitHub Pages.</small></p>
+      </footer>
+    </div>
+  </body>
+</html>
