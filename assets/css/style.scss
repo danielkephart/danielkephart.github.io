@@ -1,0 +1,33 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* 1. Round your profile photo into a clean circle */
+header img {
+  border-radius: 50%;
+  max-width: 180px;
+  display: block;
+  margin: 0 auto 15px auto;
+}
+
+/* 2. Change link colors (currently a classic academic navy blue) */
+a {
+  color: #2e3192;
+}
+
+a:hover {
+  color: #0d2b52;
+  text-decoration: underline;
+}
+
+/* 3. Make headings crisp dark charcoal instead of harsh black */
+h1, h2, h3 {
+  color: #2c3e50;
+}
+
+/* 4. Add a tiny bit of breathing room to your body text */
+body {
+  font-size: 16px;
+  line-height: 1.6;
+}
