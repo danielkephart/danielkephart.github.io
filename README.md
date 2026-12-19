@@ -1,5 +1,3 @@
-**Home** | [Research](/research) | [Teaching](/teaching)
-
 ## Greetings,
 I am a Ph.D. candidate in English literature and Meliora Digital Humanities Fellow at the University of Rochester. 
 
