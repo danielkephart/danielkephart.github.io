@@ -31,3 +31,31 @@ body {
   font-size: 16px;
   line-height: 1.6;
 }
+/* Clean vertical navigation in the sidebar */
+.site-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 20px 0;
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 15px 0;
+}
+
+.site-nav a {
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  color: #2c3e50;
+}
+
+.site-nav a:hover {
+  color: #1a4b8c;
+  padding-left: 4px;
+  transition: all 0.15s ease;
+}
+
+.sidebar-links {
+  font-size: 13px;
+  color: #666;
+}
