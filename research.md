@@ -1,7 +1,3 @@
-[Home](/) | **Research** | [Teaching](/teaching)
-
----
-
 ## Research Overview
 My scholarship focuses on the spaces where literature overlaps with lived experience.
 
