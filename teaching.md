@@ -1,7 +1,3 @@
-[Home](/) | [Research](/research) | **Teaching**
-
----
-
 ## Teaching Philosophy
 I believe that curiosity drives learning. Students learn more when their studies priotize 'making discoveries' over 'winning arguments.' My courses follow a basic paradigm established by Michael Faris (Texas Tech University): find something interesting in the primary source, explore we already know about that point of interest, and then attempt to contribute something meaningful and useful to our collective knowledge.  
 
