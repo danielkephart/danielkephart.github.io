@@ -2,3 +2,4 @@ theme: jekyll-theme-minimal
 title: Daniel Kephart
 description: Academic CV, research, and blog
 logo: /Profile.webp
+show_downloads: false
