@@ -2,6 +2,7 @@
 ---
 
 @import "{{ site.theme }}";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@500;700&display=swap');
 
 /* 1. Round your profile photo into a clean circle */
 header img {
@@ -21,15 +22,22 @@ a:hover {
   text-decoration: underline;
 }
 
-/* 3. Make headings crisp dark charcoal instead of harsh black */
-h1, h2, h3 {
-  color: #2c3e50;
-}
-
-/* 4. Add a tiny bit of breathing room to your body text */
+/* Clean sans-serif for easy reading */
 body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 16px;
   line-height: 1.6;
+  color: #333333;
+}
+
+/* Classic academic serif for headings */
+h1, h2, h3 {
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 700;
+  color: #2c3e50;
+  letter-spacing: -0.01em;
+}
+
 }
 /* Clean vertical navigation in the sidebar */
 .site-nav {
